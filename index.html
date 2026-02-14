@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lexique du Moyen Âge - Prof. Maria Grazia Bianco</title>
+    <style>
+        :root {
+            --medieval-gold: #d4af37;
+            --medieval-red: #8b0000;
+            --medieval-blue: #002366;
+            --parchment: #f4e4bc;
+            --dark-text: #2c1810;
+            --success-green: #2d5a27;
+            --error-red: #a30000;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #2c1810;
+            background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+            color: var(--dark-text);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: var(--parchment);
+            padding: 40px;
+            border: 15px solid #5d2e17;
+            border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='75' height='75'%3E%3Cg fill='none' stroke='%23d4af37' stroke-width='2'%3E%3Cpath d='M1 1h73v73H1z'/%3E%3Cpath d='M8 8h59v59H8z'/%3E%3Cpath d='M8 8L1 1m66 0l7 7m0 59l-7 7M8 67L1 74'/%3E%3C/g%3E%3C/svg%3E") 25;
+            box-shadow: 0 0 30px rgba(0,0,0,0.5);
+            border-radius: 8px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 3px double var(--medieval-red);
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Georgia', serif;
+            color: var(--medieval-red);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            font-family: 'Georgia', serif;
+            color: var(--medieval-blue);
+            border-left: 5px solid var(--medieval-gold);
+            padding-left: 15px;
+            margin-top: 40px;
+        }
+
+        .intro-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 4px solid var(--medieval-gold);
+            margin-bottom: 20px;
+        }
+
+        .signature {
+            font-weight: bold;
+            color: var(--medieval-red);
+            text-align: center;
+            margin: 20px 0;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+        }
+
+        .exercise-box {
+            background: rgba(255, 255, 255, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .grid-item {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+
+        .grid-item:hover {
+            background: rgba(212, 175, 55, 0.1);
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        select {
+            padding: 8px;
+            border-radius: 5px;
+            border: 2px solid var(--medieval-gold);
+            font-size: 1rem;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        .feedback {
+            font-size: 0.9rem;
+            margin-top: 5px;
+            font-weight: bold;
+            display: none;
+        }
+
+        .correct { color: var(--success-green); border-color: var(--success-green) !important; }
+        .wrong { color: var(--error-red); border-color: var(--error-red) !important; }
+
+        .btn-check {
+            background: var(--medieval-red);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto;
+            transition: 0.3s;
+        }
+
+        .btn-check:hover {
+            background: var(--medieval-blue);
+            transform: scale(1.05);
+        }
+
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 0.9rem;
+            border-top: 1px solid var(--medieval-gold);
+            padding-top: 20px;
+        }
+
+        .resource-link {
+            display: block;
+            color: var(--medieval-blue);
+            text-decoration: none;
+            font-style: italic;
+            margin-top: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .grid-item {
+                grid-template-columns: 1fr;
+            }
+            .container {
+                padding: 15px;
+                border-width: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <p class="signature">SITE CREATED BY PROF. MARIA GRAZIA BIANCO</p>
+        <h1>🏰 L'Univers du Moyen Âge ⚔️</h1>
+        <p><i>Exploration lexicale et littéraire de la Chanson de Roland</i></p>
+    </header>
+
+    <img src="https://images.unsplash.com/photo-1599408162165-44a240d39e1b?q=80&w=1000&auto=format&fit=crop" alt="[Immagine di castello medievale]" class="intro-img">
+
+    <section id="exercice1">
+        <h2>1. Les Sostantifs Médiévaux (30 items) 📜</h2>
+        <p>Associez chaque nom français à sa traduction italienne correcte.</p>
+        <div class="exercise-box" id="nouns-list">
+            <!-- Items generated by JS -->
+        </div>
+    </section>
+
+    <img src="https://images.unsplash.com/photo-1533038590840-1cde6e668a91?q=80&w=1000&auto=format&fit=crop" alt="[Immagine di cavaliere]" class="intro-img">
+
+    <section id="exercice2">
+        <h2>2. Les Verbes de l'Action Épique (30 items) 🗡️</h2>
+        <p>Associez chaque verbe français à sa traduction italienne.</p>
+        <div class="exercise-box" id="verbs-list">
+            <!-- Items generated by JS -->
+        </div>
+    </section>
+
+    <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?q=80&w=1000&auto=format&fit=crop" alt="[Immagine di pergamena e penna]" class="intro-img">
+
+    <section id="exercice3">
+        <h2>3. Définitions et Concepts (30 items) 💡</h2>
+        <p>Associez chaque terme à sa définition correcte.</p>
+        <div class="exercise-box" id="defs-list">
+            <!-- Items generated by JS -->
+        </div>
+    </section>
+
+    <footer>
+        <p class="signature">SITE CREATED BY PROF. MARIA GRAZIA BIANCO - 2026</p>
+        <p>learning and studying resources</p>
+        <a href="#" class="resource-link">Glossaire Complet du Moyen Âge (PDF)</a>
+    </section>
+</div>
+
+<script>
+    // Data for Nouns
+    const nounsData = [
+        {f: "Chevalier", i: "Cavaliere"}, {f: "Épée", i: "Spada"}, {f: "Roi", i: "Re"}, {f: "Château", i: "Castello"},
+        {f: "Bataille", i: "Battaglia"}, {f: "Armée", i: "Esercito"}, {f: "Neveu", i: "Nipote"}, {f: "Trahison", i: "Tradimento"},
+        {f: "Honneur", i: "Onore"}, {f: "Gant", i: "Guanto"}, {f: "Cor (Olifant)", i: "Corno"}, {f: "Empire", i: "Impero"},
+        {f: "Vassal", i: "Vassallo"}, {f: "Seigneur", i: "Signore"}, {f: "Fief", i: "Feudo"}, {f: "Hommage", i: "Omaggio"},
+        {f: "Félonie", i: "Felonia (Tradimento)"}, {f: "Chanson de geste", i: "Canzone di gesta"}, {f: "Jongleur", i: "Giullare"}, {f: "Laisse", i: "Lassa (Strofa)"},
+        {f: "Païen", i: "Pagano"}, {f: "Paradis", i: "Paradiso"}, {f: "Péché", i: "Peccato"}, {f: "Croix", i: "Croce"},
+        {f: "Bouclier", i: "Scudo"}, {f: "Heaume", i: "Elmo"}, {f: "Destrier", i: "Destriero"}, {f: "Damoiselle", i: "Damigella"},
+        {f: "Cour", i: "Corte"}, {f: "Clergé", i: "Clero"}
+    ];
+
+    // Data for Verbs
+    const verbsData = [
+        {f: "Combattre", i: "Combattere"}, {f: "Mourir", i: "Morire"}, {f: "Trahir", i: "Tradire"}, {f: "Sonner", i: "Suonare"},
+        {f: "Prier", i: "Pregare"}, {f: "Pardonner", i: "Perdonare"}, {f: "Venger", i: "Vendicare"}, {f: "Conquérir", i: "Conquistare"},
+        {f: "Servir", i: "Servire"}, {f: "Jurer", i: "Giurare"}, {f: "Briser", i: "Rompere/Spezzare"}, {f: "Pleurer", i: "Piangere"},
+        {f: "Attaquer", i: "Attaccare"}, {f: "Défendre", i: "Difendere"}, {f: "Régner", i: "Regnare"}, {f: "Obéir", i: "Obbedire"},
+        {f: "Marcher", i: "Camminare/Marciare"}, {f: "Frapper", i: "Colpire"}, {f: "Tomber", i: "Cadere"}, {f: "S'agenouiller", i: "Inginocchiarsi"},
+        {f: "Offrir", i: "Offrire"}, {f: "Recevoir", i: "Ricevere"}, {f: "Partir", i: "Partire"}, {f: "Revenir", i: "Tornare"},
+        {f: "Vaincre", i: "Vincere"}, {f: "Échouer", i: "Fallire"}, {f: "Promettre", i: "Promettere"}, {f: "Protéger", i: "Proteggere"},
+        {f: "Commander", i: "Comandare"}, {f: "Bénir", i: "Benedire"}
+    ];
+
+    // Data for Definitions
+    const defsData = [
+        {t: "Olifant", d: "Grand cor d'ivoire utilisé par Roland"},
+        {t: "Durendal", d: "Le nom de l'épée de Roland"},
+        {t: "Ganelon", d: "Le traître qui a dénoncé l'arrière-garde"},
+        {t: "Roncevaux", d: "Le lieu de la célèbre bataille en 778"},
+        {t: "Charlemagne", d: "L'empereur à la barbe fleurie"},
+        {t: "Marsile", d: "Le roi sarrasin de Saragosse"},
+        {t: "Turold", d: "Le nom mentionné à la fin du poème (auteur ?)"},
+        {t: "Geste", d: "Un récit de hauts faits héroïques (Gesta)"},
+        {t: "Vassal", d: "Un homme lié à un seigneur par l'hommage"},
+        {t: "Sarrasin", d: "Nom donné aux musulmans dans le poème"},
+        {t: "Preux", d: "Qualité d'un chevalier courageux et vaillant"},
+        {t: "Olivier", d: "L'ami sage de Roland qui conseille la prudence"},
+        {t: "Arrière-garde", d: "La partie de l'armée qui protège la retraite"},
+        {t: "Scriptorium", d: "Lieu où les moines copiaient les manuscrits"},
+        {t: "Féodalité", d: "Système politique basé sur le lien vassalique"},
+        {t: "Suzerain", d: "Le seigneur qui domine ses vassaux"},
+        {t: "Adoubement", d: "Cérémonie officielle pour devenir chevalier"},
+        {t: "Trouvère", d: "Poète compositeur de langue d'oïl (Nord)"},
+        {t: "Jongleur", d: "Artiste itinérant qui chante les poèmes"},
+        {t: "Laisse", d: "Strophe de longueur variable en vers assonancés"},
+        {t: "Épopée", d: "Long poème célébrant un héros national"},
+        {t: "Félonie", d: "Crime grave de trahison envers son seigneur"},
+        {t: "Heaume", d: "Casque en métal protégeant la tête"},
+        {t: "Haubert", d: "Cotte de mailles portée par les guerriers"},
+        {t: "Destrier", d: "Le cheval de combat du noble chevalier"},
+        {t: "Écu", d: "Le bouclier portant souvent des armoiries"},
+        {t: "Croisade", d: "Expédition militaire et religieuse en Terre Sainte"},
+        {t: "Clergé", d: "Ceux qui prient (Oratores)"},
+        {t: "Noblesse", d: "Ceux qui combattent (Bellatores)"},
+        {t: "Paysannerie", d: "Ceux qui travaillent la terre (Laboratores)"}
+    ];
+
+    function shuffle(array) {
+        return array.sort(() => Math.random() - 0.5);
+    }
+
+    function initExercise(containerId, data, type) {
+        const container = document.getElementById(containerId);
+        const options = shuffle([...data]);
+        
+        data.forEach((item, index) => {
+            const div = document.createElement('div');
+            div.className = 'grid-item';
+            
+            const label = document.createElement('label');
+            label.innerText = (type === 'def' ? item.t : item.f);
+            
+            const select = document.createElement('select');
+            select.innerHTML = '<option value="">Choisir...</option>';
+            
+            options.forEach(opt => {
+                const val = (type === 'def' ? opt.d : opt.i);
+                select.innerHTML += `<option value="${val}">${val}</option>`;
+            });
+
+            select.onchange = function() {
+                const correctVal = (type === 'def' ? item.d : item.i);
+                if (this.value === correctVal) {
+                    this.className = 'correct';
+                    this.disabled = true;
+                } else if (this.value !== "") {
+                    this.className = 'wrong';
+                    setTimeout(() => { this.className = ''; this.value = ''; }, 1000);
+                }
+            };
+
+            div.appendChild(label);
+            div.appendChild(select);
+            container.appendChild(div);
+        });
+    }
+
+    window.onload = function() {
+        initExercise('nouns-list', nounsData, 'noun');
+        initExercise('verbs-list', verbsData, 'verb');
+        initExercise('defs-list', defsData, 'def');
+    };
+</script>
+
+</body>
+</html>
